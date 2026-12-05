@@ -228,9 +228,12 @@ test("renders the updated Studio City address everywhere", async () => {
     const response = await render(pathname);
     assert.equal(response.status, 200, pathname);
     const html = await response.text();
-    assert.match(html, /11326 Venture Blvd/i, pathname);
+    assert.match(html, /11326 Ventura Blvd/i, pathname);
+    if (pathname === "/locations") {
+      assert.match(html, /11326%20Ventura%20Blvd/i, pathname);
+    }
     assert.match(html, /Studio City, CA 91604/i, pathname);
-    assert.doesNotMatch(html, /4054|Laurel Canyon/i, pathname);
+    assert.doesNotMatch(html, /4054|Laurel Canyon|Venture/i, pathname);
   }
 });
 
