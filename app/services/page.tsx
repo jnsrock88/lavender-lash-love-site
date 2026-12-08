@@ -55,6 +55,7 @@ export default function ServicesPage() {
         intro="From soft and natural to full glam, every service is customized around your features, style, and desired result."
         image={media.pageHeroes.services}
         imageAlt="Client portrait showcasing a finished custom eyelash extension set"
+        imageFit="contain"
         label="Approved client portrait"
       />
 

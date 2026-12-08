@@ -85,6 +85,7 @@ test("uses the approved client portrait for the Services hero", async () => {
   const html = await response.text();
   assert.match(html, /services-hero-client-lash-portrait\.jpg/);
   assert.match(html, /Client portrait showcasing a finished custom eyelash extension set/);
+  assert.match(html, /object-fit:contain/);
   assert.doesNotMatch(html, /temporary-current-site\/gallery-04\.jpg/);
 });
 
