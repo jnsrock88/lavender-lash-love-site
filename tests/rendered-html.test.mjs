@@ -182,6 +182,13 @@ test("renders the approved booking policies without placeholders", async () => {
   assert.doesNotMatch(html, /Prototype notice/i);
 });
 
+test("keeps the Policies layout constrained on mobile screens", async () => {
+  const css = await readFile(new URL("../app/globals.css", import.meta.url), "utf8");
+  assert.match(css, /\.policy-list > section \{[\s\S]*?grid-template-columns: 3rem minmax\(0, 1fr\)/);
+  assert.match(css, /\.policy-table-wrap table \{[\s\S]*?min-width: 0;[\s\S]*?table-layout: fixed/);
+  assert.match(css, /\.policy-list h2 \{[\s\S]*?overflow-wrap: anywhere/);
+});
+
 test("keeps business links and media centralized", async () => {
   const [content, media, home, services, contact, locations, chrome] = await Promise.all([
     readFile(new URL("../app/content.ts", import.meta.url), "utf8"),

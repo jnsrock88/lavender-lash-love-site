@@ -2305,15 +2305,21 @@ blockquote {
 }
 
 .policy-list {
+  min-width: 0;
   border-top: 1px solid var(--line);
 }
 
 .policy-list > section {
   display: grid;
-  grid-template-columns: 3rem 1fr;
+  min-width: 0;
+  grid-template-columns: 3rem minmax(0, 1fr);
   gap: 2rem;
   padding: 2.5rem 0;
   border-bottom: 1px solid var(--line);
+}
+
+.policy-list > section > div {
+  min-width: 0;
 }
 
 .policy-list > section > span {
@@ -3135,9 +3141,50 @@ blockquote {
     border-radius: 5rem 5rem 0.75rem 0.75rem;
   }
 
+  .policies-page {
+    width: 100%;
+    max-width: 100%;
+    gap: 2.5rem;
+    overflow: hidden;
+  }
+
   .policy-list > section {
-    grid-template-columns: 2rem 1fr;
-    gap: 1rem;
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
+  }
+
+  .policy-list h2 {
+    max-width: 100%;
+    font-size: clamp(2.25rem, 11vw, 3.2rem);
+    overflow-wrap: anywhere;
+  }
+
+  .policy-list p,
+  .policy-list li,
+  .policy-list h3 {
+    overflow-wrap: anywhere;
+  }
+
+  .policy-table-wrap {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .policy-table-wrap table {
+    width: 100%;
+    min-width: 0;
+    table-layout: fixed;
+  }
+
+  .policy-table-wrap th,
+  .policy-table-wrap td {
+    padding: 0.7rem 0.55rem;
+    overflow-wrap: anywhere;
+  }
+
+  .policy-table-wrap th:first-child,
+  .policy-table-wrap td:first-child {
+    width: 46%;
   }
 
   .site-footer {
