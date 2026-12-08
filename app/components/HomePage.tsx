@@ -164,6 +164,16 @@ export function HomePage() {
 
       <section className="testimonials section-pad">
         <p className="eyebrow">Testimonials</p>
+        <div className="testimonial-actions">
+          <a
+            className="button button-primary"
+            href={business.reviews.google}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Read Our Google Reviews
+          </a>
+        </div>
         <div className="testimonial-grid">
           {testimonials.map((testimonial) => (
             <blockquote key={testimonial.name}>

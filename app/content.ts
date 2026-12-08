@@ -23,6 +23,9 @@ export const business = {
     instagram: "https://www.instagram.com/lavenderlashlove",
     facebook: "https://www.facebook.com/lavenderlashlove",
   },
+  reviews: {
+    google: "https://share.google/IFUjR88NFvJjw7CkR",
+  },
   locations: {
     studioCity: {
       city: "Studio City",

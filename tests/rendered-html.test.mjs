@@ -54,6 +54,8 @@ test("server-renders the Lavender Lash Love homepage", async () => {
   assert.match(html, /Nicole<\/cite>/);
   assert.match(html, /Nyrie<\/cite>/);
   assert.equal((html.match(/<blockquote/g) ?? []).length, 3);
+  assert.match(html, /href="https:\/\/share\.google\/IFUjR88NFvJjw7CkR"/);
+  assert.match(html, />Read Our Google Reviews<\/a>/);
   assert.doesNotMatch(html, /Kind words|Placeholder testimonials|Client name placeholder/i);
   assert.match(html, /licensed cosmetologist since 2008 and lash artist since 2012/i);
   assert.match(html, /reaction when they open their eyes to their new lashes/i);

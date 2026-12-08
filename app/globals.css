@@ -882,6 +882,12 @@ blockquote {
   text-transform: uppercase;
 }
 
+.testimonial-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: clamp(2.5rem, 4vw, 4rem);
+}
+
 .faq {
   background: var(--cream);
 }
