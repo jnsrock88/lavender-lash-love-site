@@ -30,7 +30,8 @@ All media references are centralized in `app/media.ts`. Production assets are ap
 | `public/images/approved/classic-lashes-result.jpg` | Home, Services | Classic Lashes | Owner-supplied close-up of a finished classic lash set | 1094:1438 | Approved production; web optimized from owner-supplied PNG |
 | `public/images/temporary-current-site/service-classic.jpg` | Media archive | Former Classic Lashes image | Replaced existing-site lash result | 1:1 | Temporary, currently unused |
 | `public/images/temporary-current-site/service-hybrid.png` | Home, Services | Lash Full Set | Existing-site lash result | 1:1 | Temporary production placeholder |
-| `public/images/temporary-current-site/service-volume.jpg` | Home, Services | Volume Lashes | Existing-site lash result | 1:1 | Temporary production placeholder |
+| `public/images/approved/volume-lashes-result.jpg` | Home, Services | Volume Lashes | Owner-supplied portrait featuring a finished volume lash set | 1086:1448 | Approved production; web optimized from owner-supplied PNG |
+| `public/images/temporary-current-site/service-volume.jpg` | Media archive | Former Volume Lashes image | Replaced existing-site lash result | 1:1 | Temporary, currently unused |
 | `public/images/beauty-portrait-02.jpeg` | Home, Services | Additional Services | Editorial beauty image | 2:3 | Temporary stock |
 | `public/images/approved/korean-lash-lift-tint.jpg` | Home, Services | Korean Lash/Brow Lift and Tint | Owner-supplied finished client portrait | 4:3 | Approved production |
 | `public/images/approved/services-hero-client-lash-portrait.jpg` | Services | Hero beside “Find the service that feels like you.” | Owner-supplied finished custom lash portrait | 3:4 | Approved production; web optimized from owner-supplied JPG |
