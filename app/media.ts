@@ -171,7 +171,7 @@ export const media = {
     },
   ],
   pageHeroes: {
-    services: `${temporaryCurrentSite}/gallery-04.jpg`,
+    services: "/images/approved/services-hero-client-lash-portrait.jpg",
     gallery: "/images/approved/gallery-hero-finished-lash-portrait.jpg",
     contact: "/images/beauty-portrait-03.jpeg",
     faq: `${temporaryCurrentSite}/gallery-03.png`,

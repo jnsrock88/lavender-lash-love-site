@@ -32,9 +32,10 @@ All media references are centralized in `app/media.ts`. Production assets are ap
 | `public/images/temporary-current-site/service-volume.jpg` | Home, Services | Volume Lashes | Existing-site lash result | 1:1 | Temporary production placeholder |
 | `public/images/beauty-portrait-02.jpeg` | Home, Services | Additional Services | Editorial beauty image | 2:3 | Temporary stock |
 | `public/images/approved/korean-lash-lift-tint.jpg` | Home, Services | Korean Lash/Brow Lift and Tint | Owner-supplied finished client portrait | 4:3 | Approved production |
+| `public/images/approved/services-hero-client-lash-portrait.jpg` | Services | Hero beside “Find the service that feels like you.” | Owner-supplied finished custom lash portrait | 3:4 | Approved production; web optimized from owner-supplied JPG |
 | `public/images/approved/gallery-hero-finished-lash-portrait.jpg` | Gallery | Hero image beside “Portraits in softness, shape, and light.” | Owner-supplied finished lash portrait | 3:4 | Approved production |
 | `public/images/approved/gallery-client-portrait-01.jpg` through `gallery-client-portrait-20.jpg` | Gallery | Client portfolio grid and accessible image viewer | Owner-supplied client lash photography | Mixed portrait and square | Approved production |
-| `public/images/temporary-current-site/gallery-01.png` through `gallery-08.jpg` | Services, Experience, FAQ | Supporting service, mapping, and page imagery | Existing-site lash portfolio | Mixed | Temporary production placeholders; removed from Gallery portfolio |
+| `public/images/temporary-current-site/gallery-01.png` through `gallery-08.jpg` | Experience, FAQ | Supporting mapping and page imagery | Existing-site lash portfolio | Mixed | Temporary production placeholders; removed from Gallery portfolio and Services hero |
 | `public/images/beauty-portrait-02.jpeg` and `beauty-portrait-03.jpeg` | Media registry, Services, Contact | Reserved editorial portrait studies | Supporting and optional future editorial use | Mixed | Temporary stock; removed from Gallery portfolio |
 | `public/og.png` | Media archive | Legacy Open Graph image | Retained non-logo campaign artwork, no longer used by metadata | 1.75:1 | Temporary, currently unused |
 

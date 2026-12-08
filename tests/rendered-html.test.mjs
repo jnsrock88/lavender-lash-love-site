@@ -78,6 +78,16 @@ test("server-renders every approved primary route", async () => {
   }
 });
 
+test("uses the approved client portrait for the Services hero", async () => {
+  const response = await render("/services");
+  assert.equal(response.status, 200);
+
+  const html = await response.text();
+  assert.match(html, /services-hero-client-lash-portrait\.jpg/);
+  assert.match(html, /Client portrait showcasing a finished custom eyelash extension set/);
+  assert.doesNotMatch(html, /temporary-current-site\/gallery-04\.jpg/);
+});
+
 test("renders the approved 20-image client gallery without temporary portfolio imagery", async () => {
   const response = await render("/gallery");
   assert.equal(response.status, 200);

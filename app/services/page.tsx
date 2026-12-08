@@ -54,8 +54,8 @@ export default function ServicesPage() {
         title="Find the service that feels like you."
         intro="From soft and natural to full glam, every service is customized around your features, style, and desired result."
         image={media.pageHeroes.services}
-        imageAlt="Close-up of finished lash artistry"
-        label="Finished client portrait"
+        imageAlt="Client portrait showcasing a finished custom eyelash extension set"
+        label="Approved client portrait"
       />
 
       <nav className="services-category-nav" aria-label="Service categories">
