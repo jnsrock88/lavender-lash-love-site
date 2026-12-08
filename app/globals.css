@@ -1874,6 +1874,14 @@ blockquote {
   object-position: center 34%;
 }
 
+.about-chapter-media-working img {
+  object-position: center 50%;
+}
+
+.about-chapter-media-aftercare img {
+  object-position: center 60%;
+}
+
 .about-chapter-media-photo::after {
   display: none;
 }

@@ -41,7 +41,14 @@ export default function AboutPage() {
         </section>
 
         <section className="about-chapter section-pad" aria-labelledby="about-art">
-          <div className="about-chapter-media" role="img" aria-label="Photo space for The Art Behind the Lashes" />
+          <div className="about-chapter-media about-chapter-media-photo about-chapter-media-working">
+            <Image
+              src={media.about.lashApplication}
+              alt="Jen applying eyelash extensions to a client"
+              fill
+              sizes="(max-width: 720px) 100vw, 42vw"
+            />
+          </div>
           <div className="about-chapter-copy">
             <p className="about-chapter-number">02.</p>
             <h2 id="about-art">The Art Behind the Lashes</h2>
@@ -53,7 +60,14 @@ export default function AboutPage() {
         </section>
 
         <section className="about-chapter section-pad" aria-labelledby="about-care">
-          <div className="about-chapter-media" role="img" aria-label="Photo space for More Than an Appointment" />
+          <div className="about-chapter-media about-chapter-media-photo about-chapter-media-aftercare">
+            <Image
+              src={media.about.aftercareStudio}
+              alt="Lavender Lash Love aftercare products in the studio"
+              fill
+              sizes="(max-width: 720px) 100vw, 42vw"
+            />
+          </div>
           <div className="about-chapter-copy">
             <p className="about-chapter-number">03.</p>
             <h2 id="about-care">More Than an Appointment</h2>

@@ -24,6 +24,8 @@ export const media = {
     homePortrait: "/images/approved/jen-about-hero.jpeg",
     hero: "/images/approved/jen-about-hero.jpeg",
     meetJenPortrait: "/images/approved/jen-meet-portrait.jpg",
+    lashApplication: "/images/approved/jen-lash-application.jpg",
+    aftercareStudio: "/images/approved/jen-aftercare-studio.jpg",
     working: "/images/approved/jen-working.jpg",
     consultation: "/images/approved/jen-consultation.jpg",
     studio: "/images/approved/jen-studio.jpg",
