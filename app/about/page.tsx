@@ -79,7 +79,14 @@ export default function AboutPage() {
         </section>
 
         <section className="about-chapter section-pad" aria-labelledby="about-experience">
-          <div className="about-chapter-media" role="img" aria-label="Photo space for Your Lash Experience Starts Here" />
+          <div className="about-chapter-media about-chapter-media-photo about-chapter-media-result">
+            <Image
+              src={media.about.finishedLashResult}
+              alt="Finished custom eyelash extension result"
+              fill
+              sizes="(max-width: 720px) 100vw, 42vw"
+            />
+          </div>
           <div className="about-chapter-copy">
             <p className="about-chapter-number">04.</p>
             <h2 id="about-experience">Your Lash Experience Starts Here</h2>

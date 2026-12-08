@@ -91,13 +91,15 @@ test("renders the four approved About Jen chapters with Jen's portrait and photo
   assert.match(html, /licensed cosmetologist in 2008/);
   assert.match(html, /opportunity to learn eyelash extensions came along in 2012/);
   assert.match(html, /over 14 years of lash experience/);
-  assert.equal((html.match(/class="about-chapter-media" role="img"/g) ?? []).length, 1);
+  assert.equal((html.match(/class="about-chapter-media" role="img"/g) ?? []).length, 0);
   assert.match(html, /jen-meet-portrait\.jpg/);
   assert.match(html, /Portrait of Jen Shedrock, artist behind Lavender Lash Love/);
   assert.match(html, /jen-lash-application\.jpg/);
   assert.match(html, /Jen applying eyelash extensions to a client/);
   assert.match(html, /jen-aftercare-studio\.jpg/);
   assert.match(html, /Lavender Lash Love aftercare products in the studio/);
+  assert.match(html, /finished-lash-result\.jpg/);
+  assert.match(html, /Finished custom eyelash extension result/);
   assert.match(html, /Book Your Appointment/);
   assert.doesNotMatch(html.replaceAll("<!-- -->", ""), /Book Your Appointment 💜/);
   assert.doesNotMatch(html, /I want every client to feel seen before a single lash is placed/);

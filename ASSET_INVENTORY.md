@@ -10,6 +10,7 @@ All media references are centralized in `app/media.ts`. Production assets are ap
 | `public/images/approved/jen-meet-portrait.jpg` | About Jen | 01. Meet Jen | Owner-supplied portrait of Jen | 3:4 | Approved production; web optimized from owner-supplied PNG |
 | `public/images/approved/jen-lash-application.jpg` | About Jen | 02. The Art Behind the Lashes | Jen applying eyelash extensions to a client | 1010:1557 | Approved production; web optimized from owner-supplied PNG |
 | `public/images/approved/jen-aftercare-studio.jpg` | About Jen | 03. More Than an Appointment | Branded aftercare products in the Lavender Lash Love studio | 941:1672 | Approved production; web optimized from owner-supplied PNG |
+| `public/images/approved/finished-lash-result.jpg` | About Jen | 04. Your Lash Experience Starts Here | Finished custom eyelash extension portrait | 3:4 | Approved production; web optimized from owner-supplied PNG |
 | `public/images/approved/jen-working.jpg` | About Jen | Philosophy | Jen performing a lash application | 5:4 | Approved production |
 | `public/images/approved/jen-consultation.jpg` | About Jen | Trust narrative | Jen consulting with a client | 4:5 | Approved production |
 | `public/images/approved/jen-studio.jpg` | About Jen | Trust narrative | Lavender Lash Love studio | 4:5 | Approved production |
