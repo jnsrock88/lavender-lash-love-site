@@ -33,6 +33,10 @@ test("server-renders the Lavender Lash Love homepage", async () => {
   assert.match(html, /Enhance your natural beauty with luxurious lashes &amp; brows/i);
   assert.match(html, /Custom lashes/);
   assert.match(html, /designed for you\./);
+  assert.match(html, /home-hero-lash-care-products\.jpg/);
+  assert.match(html, /Lavender Lash Love lash shampoo, care card, and lash wand/);
+  assert.match(html, /jen-meet-portrait\.jpg/);
+  assert.doesNotMatch(html, /home-hero-lash-application\.jpg/);
   assert.match(html, /Book your appointment/i);
   assert.doesNotMatch(html, /Custom lash artistry/);
   assert.doesNotMatch(html, /Softness, shape, and light\./);
@@ -111,15 +115,15 @@ test("uses the approved full set, classic, and volume lash results on Home and S
   }
 });
 
-test("renders the approved 26-image client gallery without temporary portfolio imagery", async () => {
+test("renders the approved 27-image client gallery without temporary portfolio imagery", async () => {
   const response = await render("/gallery");
   assert.equal(response.status, 200);
 
   const html = await response.text();
-  for (let index = 1; index <= 26; index += 1) {
+  for (let index = 1; index <= 27; index += 1) {
     assert.match(html, new RegExp(`gallery-client-portrait-${String(index).padStart(2, "0")}\\.jpg`));
   }
-  assert.equal((html.match(/gallery-client-portrait-\d{2}\.jpg/g) ?? []).length, 26);
+  assert.equal((html.match(/gallery-client-portrait-\d{2}\.jpg/g) ?? []).length, 27);
   assert.doesNotMatch(html, /Temporary portfolio imagery|temporary selections/i);
   assert.doesNotMatch(html, /temporary-current-site\/gallery-|beauty-portrait-0[12]\.jpeg/);
 });

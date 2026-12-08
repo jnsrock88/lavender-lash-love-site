@@ -5,9 +5,9 @@ All media references are centralized in `app/media.ts`. Production assets are ap
 | Filename | Page | Section | Image role | Source ratio | Status |
 | --- | --- | --- | --- | --- | --- |
 | `public/brand/logo-primary-transparent-2026.png` | Global | Header, footer, 404, favicon, social metadata | Official protected primary logo, rendered uncropped and proportionally | 3782:1508 transparent canvas | Approved production; sole logo asset |
-| `public/images/approved/jen-about-hero.jpeg` | Home | Meet Jen | Artist portrait | 4:5 | Approved production |
+| `public/images/approved/jen-about-hero.jpeg` | Media registry | Former Home Meet Jen portrait | Artist portrait | 4:5 | Approved, retained for About hero |
 | `public/images/approved/jen-about-hero.jpeg` | About Jen | Hero | Portrait-led artist hero | 4:5 | Approved production |
-| `public/images/approved/jen-meet-portrait.jpg` | About Jen | 01. Meet Jen | Owner-supplied portrait of Jen | 3:4 | Approved production; web optimized from owner-supplied PNG |
+| `public/images/approved/jen-meet-portrait.jpg` | Home, About Jen | Meet Jen portrait | Owner-supplied solo portrait of Jen | 3:4 | Approved production; web optimized from owner-supplied PNG |
 | `public/images/approved/jen-lash-application.jpg` | About Jen | 02. The Art Behind the Lashes | Jen applying eyelash extensions to a client | 1010:1557 | Approved production; web optimized from owner-supplied PNG |
 | `public/images/approved/jen-aftercare-studio.jpg` | About Jen | 03. More Than an Appointment | Branded aftercare products in the Lavender Lash Love studio | 941:1672 | Approved production; web optimized from owner-supplied PNG |
 | `public/images/approved/finished-lash-result.jpg` | About Jen | 04. Your Lash Experience Starts Here | Finished custom eyelash extension portrait | 3:4 | Approved production; web optimized from owner-supplied PNG |
@@ -25,7 +25,8 @@ All media references are centralized in `app/media.ts`. Production assets are ap
 | `public/images/approved/thousand-oaks-goddess-exterior.jpg` | Home, Locations | Thousand Oaks | Goddess Beauty Salon exterior | 1080:923 | Approved production, web optimized from owner-supplied PNG |
 | `public/images/approved/locations-hero-studio-room.jpg` | Locations | Hero | Lavender Lash Love treatment room | 3:4 | Approved production, web optimized from owner-supplied PNG |
 | `public/images/approved/jen-personality.jpg` | Media registry | Reserved Jen personality portrait | Optional future editorial use | 3:4 | Approved, currently unused |
-| `public/images/approved/home-hero-lash-application.jpg` | Home | Hero | Jen applying eyelash extensions to a client | 2:3 | Approved production |
+| `public/images/approved/home-hero-lash-application.jpg` | Media archive | Former Home hero | Jen applying eyelash extensions to a client | 2:3 | Approved, currently unused |
+| `public/images/approved/home-hero-lash-care-products.jpg` | Home | Hero | Lavender Lash Love shampoo, care card, and lash wand | 941:1672 | Approved production; web optimized from owner-supplied PNG |
 | `public/images/beauty-portrait-01.jpeg` | Media registry | Reserved editorial beauty portrait | Optional future editorial use | 2:3 | Temporary stock, currently unused |
 | `public/images/approved/classic-lashes-result.jpg` | Home, Services | Classic Lashes | Owner-supplied close-up of a finished classic lash set | 1094:1438 | Approved production; web optimized from owner-supplied PNG |
 | `public/images/temporary-current-site/service-classic.jpg` | Media archive | Former Classic Lashes image | Replaced existing-site lash result | 1:1 | Temporary, currently unused |
@@ -37,7 +38,7 @@ All media references are centralized in `app/media.ts`. Production assets are ap
 | `public/images/approved/korean-lash-lift-tint.jpg` | Home, Services | Korean Lash/Brow Lift and Tint | Owner-supplied finished client portrait | 4:3 | Approved production |
 | `public/images/approved/services-hero-client-lash-portrait.jpg` | Services | Hero beside “Find the service that feels like you.” | Owner-supplied finished custom lash portrait | 3:4 | Approved production; web optimized from owner-supplied JPG |
 | `public/images/approved/gallery-hero-finished-lash-portrait.jpg` | Gallery | Hero image beside “Portraits in softness, shape, and light.” | Owner-supplied finished lash portrait | 3:4 | Approved production |
-| `public/images/approved/gallery-client-portrait-01.jpg` through `gallery-client-portrait-26.jpg` | Gallery | Client portfolio grid and accessible image viewer | Owner-supplied client lash photography | Mixed portrait and square | Approved production |
+| `public/images/approved/gallery-client-portrait-01.jpg` through `gallery-client-portrait-27.jpg` | Gallery | Client portfolio grid and accessible image viewer | Owner-supplied client lash photography | Mixed portrait and square | Approved production |
 | `public/images/approved/faq-hero-lash-application.jpg` | FAQ | Hero | Jen applying eyelash extensions to a client | 1:1 | Approved production; web optimized from owner-supplied JPG |
 | `public/images/temporary-current-site/gallery-01.png` through `gallery-08.jpg` | Experience | Supporting mapping imagery | Existing-site lash portfolio | Mixed | Temporary production placeholders; removed from Gallery portfolio, Services hero, and FAQ hero |
 | `public/images/beauty-portrait-02.jpeg` and `beauty-portrait-03.jpeg` | Media registry, Services, Contact | Reserved editorial portrait studies | Supporting and optional future editorial use | Mixed | Temporary stock; removed from Gallery portfolio |

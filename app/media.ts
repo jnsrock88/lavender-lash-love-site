@@ -5,7 +5,7 @@ export const media = {
     logo: "/brand/logo-primary-transparent-2026.png",
   },
   home: {
-    hero: "/images/approved/home-hero-lash-application.jpg",
+    hero: "/images/approved/home-hero-lash-care-products.jpg",
   },
   prototype: {
     portraitPrimary: "/images/beauty-portrait-01.jpeg",
@@ -21,7 +21,7 @@ export const media = {
     keratin: "/images/approved/korean-lash-lift-tint.jpg",
   },
   about: {
-    homePortrait: "/images/approved/jen-about-hero.jpeg",
+    homePortrait: "/images/approved/jen-meet-portrait.jpg",
     hero: "/images/approved/jen-about-hero.jpeg",
     meetJenPortrait: "/images/approved/jen-meet-portrait.jpg",
     lashApplication: "/images/approved/jen-lash-application.jpg",
@@ -203,6 +203,12 @@ export const media = {
       src: "/images/approved/gallery-client-portrait-26.jpg",
       alt: "Client portrait featuring a bold full lash set",
       label: "Full lash artistry",
+      className: "portrait",
+    },
+    {
+      src: "/images/approved/gallery-client-portrait-27.jpg",
+      alt: "Reclining client portrait featuring a full custom lash set",
+      label: "Custom lash artistry",
       className: "portrait",
     },
   ],

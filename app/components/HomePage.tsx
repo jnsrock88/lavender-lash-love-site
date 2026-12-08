@@ -61,7 +61,7 @@ export function HomePage() {
         <div className="hero-visual">
           <Image
             src={media.home.hero}
-            alt="Jen applying eyelash extensions to a client"
+            alt="Lavender Lash Love lash shampoo, care card, and lash wand"
             fill
             priority
             sizes="(max-width: 760px) 100vw, 58vw"
