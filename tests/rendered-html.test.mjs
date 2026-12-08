@@ -89,6 +89,24 @@ test("uses the approved client portrait for the Services hero", async () => {
   assert.doesNotMatch(html, /temporary-current-site\/gallery-04\.jpg/);
 });
 
+test("uses the approved classic lash result on Home and Services", async () => {
+  const [homeResponse, servicesResponse] = await Promise.all([
+    render("/"),
+    render("/services"),
+  ]);
+  assert.equal(homeResponse.status, 200);
+  assert.equal(servicesResponse.status, 200);
+
+  const [homeHtml, servicesHtml] = await Promise.all([
+    homeResponse.text(),
+    servicesResponse.text(),
+  ]);
+  for (const html of [homeHtml, servicesHtml]) {
+    assert.match(html, /classic-lashes-result\.jpg/);
+    assert.doesNotMatch(html, /temporary-current-site\/service-classic\.jpg/);
+  }
+});
+
 test("renders the approved 20-image client gallery without temporary portfolio imagery", async () => {
   const response = await render("/gallery");
   assert.equal(response.status, 200);

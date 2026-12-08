@@ -27,7 +27,8 @@ All media references are centralized in `app/media.ts`. Production assets are ap
 | `public/images/approved/jen-personality.jpg` | Media registry | Reserved Jen personality portrait | Optional future editorial use | 3:4 | Approved, currently unused |
 | `public/images/approved/home-hero-lash-application.jpg` | Home | Hero | Jen applying eyelash extensions to a client | 2:3 | Approved production |
 | `public/images/beauty-portrait-01.jpeg` | Media registry | Reserved editorial beauty portrait | Optional future editorial use | 2:3 | Temporary stock, currently unused |
-| `public/images/temporary-current-site/service-classic.jpg` | Home, Services | Classic Lashes | Existing-site lash result | 1:1 | Temporary production placeholder |
+| `public/images/approved/classic-lashes-result.jpg` | Home, Services | Classic Lashes | Owner-supplied close-up of a finished classic lash set | 1094:1438 | Approved production; web optimized from owner-supplied PNG |
+| `public/images/temporary-current-site/service-classic.jpg` | Media archive | Former Classic Lashes image | Replaced existing-site lash result | 1:1 | Temporary, currently unused |
 | `public/images/temporary-current-site/service-hybrid.png` | Home, Services | Lash Full Set | Existing-site lash result | 1:1 | Temporary production placeholder |
 | `public/images/temporary-current-site/service-volume.jpg` | Home, Services | Volume Lashes | Existing-site lash result | 1:1 | Temporary production placeholder |
 | `public/images/beauty-portrait-02.jpeg` | Home, Services | Additional Services | Editorial beauty image | 2:3 | Temporary stock |

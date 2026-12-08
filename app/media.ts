@@ -14,7 +14,7 @@ export const media = {
     lashDetail: "/images/lash-detail-01.jpeg",
   },
   services: {
-    classic: `${temporaryCurrentSite}/service-classic.jpg`,
+    classic: "/images/approved/classic-lashes-result.jpg",
     hybrid: `${temporaryCurrentSite}/service-hybrid.png`,
     volume: `${temporaryCurrentSite}/service-volume.jpg`,
     fourthPlaceholder: "/images/beauty-portrait-02.jpeg",
