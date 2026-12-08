@@ -7,6 +7,7 @@ All media references are centralized in `app/media.ts`. Production assets are ap
 | `public/brand/logo-primary-transparent-2026.png` | Global | Header, footer, 404, favicon, social metadata | Official protected primary logo, rendered uncropped and proportionally | 3782:1508 transparent canvas | Approved production; sole logo asset |
 | `public/images/approved/jen-about-hero.jpeg` | Home | Meet Jen | Artist portrait | 4:5 | Approved production |
 | `public/images/approved/jen-about-hero.jpeg` | About Jen | Hero | Portrait-led artist hero | 4:5 | Approved production |
+| `public/images/approved/jen-meet-portrait.jpg` | About Jen | 01. Meet Jen | Owner-supplied portrait of Jen | 3:4 | Approved production; web optimized from owner-supplied PNG |
 | `public/images/approved/jen-working.jpg` | About Jen | Philosophy | Jen performing a lash application | 5:4 | Approved production |
 | `public/images/approved/jen-consultation.jpg` | About Jen | Trust narrative | Jen consulting with a client | 4:5 | Approved production |
 | `public/images/approved/jen-studio.jpg` | About Jen | Trust narrative | Lavender Lash Love studio | 4:5 | Approved production |

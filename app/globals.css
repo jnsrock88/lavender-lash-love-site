@@ -1869,6 +1869,15 @@ blockquote {
   content: "";
 }
 
+.about-chapter-media-photo img {
+  object-fit: cover;
+  object-position: center 34%;
+}
+
+.about-chapter-media-photo::after {
+  display: none;
+}
+
 .about-chapter-number,
 .about-chapter-kicker {
   color: var(--champagne);

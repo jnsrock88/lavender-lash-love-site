@@ -78,7 +78,7 @@ test("server-renders every approved primary route", async () => {
   }
 });
 
-test("renders the four approved About Jen chapters with photo spaces", async () => {
+test("renders the four approved About Jen chapters with Jen's portrait and photo spaces", async () => {
   const response = await render("/about");
   assert.equal(response.status, 200);
 
@@ -91,7 +91,9 @@ test("renders the four approved About Jen chapters with photo spaces", async () 
   assert.match(html, /licensed cosmetologist in 2008/);
   assert.match(html, /opportunity to learn eyelash extensions came along in 2012/);
   assert.match(html, /over 14 years of lash experience/);
-  assert.equal((html.match(/class="about-chapter-media"/g) ?? []).length, 4);
+  assert.equal((html.match(/class="about-chapter-media" role="img"/g) ?? []).length, 3);
+  assert.match(html, /jen-meet-portrait\.jpg/);
+  assert.match(html, /Portrait of Jen Shedrock, artist behind Lavender Lash Love/);
   assert.match(html, /Book Your Appointment/);
   assert.doesNotMatch(html.replaceAll("<!-- -->", ""), /Book Your Appointment 💜/);
   assert.doesNotMatch(html, /I want every client to feel seen before a single lash is placed/);

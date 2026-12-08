@@ -1,4 +1,6 @@
+import Image from "next/image";
 import { BOOKING_CHOOSER_URL } from "../content";
+import { media } from "../media";
 
 export const metadata = {
   title: "About Jen | Lavender Lash Love",
@@ -14,7 +16,15 @@ export default function AboutPage() {
 
       <div className="about-chapters">
         <section className="about-chapter section-pad" aria-labelledby="about-meet-jen">
-          <div className="about-chapter-media" role="img" aria-label="Photo space for Meet Jen" />
+          <div className="about-chapter-media about-chapter-media-photo">
+            <Image
+              src={media.about.meetJenPortrait}
+              alt="Portrait of Jen Shedrock, artist behind Lavender Lash Love"
+              fill
+              sizes="(max-width: 720px) 100vw, 42vw"
+              priority
+            />
+          </div>
           <div className="about-chapter-copy">
             <p className="about-chapter-number">01.</p>
             <h2 id="about-meet-jen">Meet Jen</h2>
