@@ -29,6 +29,7 @@ export function PageHero({
   intro,
   image,
   imageAlt,
+  imageFit = "cover",
   label = "Prototype imagery",
 }: {
   eyebrow: string;
@@ -36,6 +37,7 @@ export function PageHero({
   intro?: string;
   image?: string;
   imageAlt?: string;
+  imageFit?: "cover" | "contain";
   label?: string;
 }) {
   return (
@@ -56,6 +58,7 @@ export function PageHero({
             fill
             priority
             sizes="(max-width: 700px) 100vw, 48vw"
+            style={{ objectFit: imageFit }}
           />
         ) : (
           <div className="neutral-placeholder" aria-label={label} />
