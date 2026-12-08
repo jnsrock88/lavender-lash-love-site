@@ -111,15 +111,15 @@ test("uses the approved full set, classic, and volume lash results on Home and S
   }
 });
 
-test("renders the approved 20-image client gallery without temporary portfolio imagery", async () => {
+test("renders the approved 26-image client gallery without temporary portfolio imagery", async () => {
   const response = await render("/gallery");
   assert.equal(response.status, 200);
 
   const html = await response.text();
-  for (let index = 1; index <= 20; index += 1) {
+  for (let index = 1; index <= 26; index += 1) {
     assert.match(html, new RegExp(`gallery-client-portrait-${String(index).padStart(2, "0")}\\.jpg`));
   }
-  assert.equal((html.match(/gallery-client-portrait-\d{2}\.jpg/g) ?? []).length, 20);
+  assert.equal((html.match(/gallery-client-portrait-\d{2}\.jpg/g) ?? []).length, 26);
   assert.doesNotMatch(html, /Temporary portfolio imagery|temporary selections/i);
   assert.doesNotMatch(html, /temporary-current-site\/gallery-|beauty-portrait-0[12]\.jpeg/);
 });

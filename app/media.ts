@@ -169,6 +169,42 @@ export const media = {
       label: "Dramatic lash artistry",
       className: "square",
     },
+    {
+      src: "/images/approved/gallery-client-portrait-21.jpg",
+      alt: "Red-haired client portrait featuring a full custom lash set",
+      label: "Custom lash artistry",
+      className: "portrait",
+    },
+    {
+      src: "/images/approved/gallery-client-portrait-22.jpg",
+      alt: "Smiling blonde client portrait featuring a natural lash look",
+      label: "Natural lash artistry",
+      className: "portrait",
+    },
+    {
+      src: "/images/approved/gallery-client-portrait-23.jpg",
+      alt: "Smiling blonde client portrait featuring soft custom lashes",
+      label: "Soft lash artistry",
+      className: "portrait",
+    },
+    {
+      src: "/images/approved/gallery-client-portrait-24.jpg",
+      alt: "Client portrait featuring a full dramatic lash set",
+      label: "Dramatic lash artistry",
+      className: "portrait",
+    },
+    {
+      src: "/images/approved/gallery-client-portrait-25.jpg",
+      alt: "Client portrait featuring a polished custom lash set",
+      label: "Custom lash artistry",
+      className: "portrait",
+    },
+    {
+      src: "/images/approved/gallery-client-portrait-26.jpg",
+      alt: "Client portrait featuring a bold full lash set",
+      label: "Full lash artistry",
+      className: "portrait",
+    },
   ],
   pageHeroes: {
     services: "/images/approved/services-hero-client-lash-portrait.jpg",
