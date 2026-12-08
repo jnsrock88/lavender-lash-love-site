@@ -15,8 +15,8 @@ export default function GalleryPage() {
         title="Portraits in softness, shape, and light."
         intro="A curated study of detail and expression. Current images are temporary selections from Lavender Lash Love’s existing portfolio."
         image={media.pageHeroes.gallery}
-        imageAlt="Finished lash artistry from the Lavender Lash Love portfolio"
-        label="Temporary current-site imagery"
+        imageAlt="Client portrait showcasing a finished custom eyelash extension set"
+        label="Approved client portrait"
       />
       <section className="portfolio section-pad" aria-label="Lash artistry portfolio">
         <LightboxGallery />

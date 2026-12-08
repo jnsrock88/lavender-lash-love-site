@@ -100,7 +100,7 @@ export const media = {
   ],
   pageHeroes: {
     services: `${temporaryCurrentSite}/gallery-04.jpg`,
-    gallery: `${temporaryCurrentSite}/gallery-02.png`,
+    gallery: "/images/approved/gallery-hero-finished-lash-portrait.jpg",
     contact: "/images/beauty-portrait-03.jpeg",
     faq: `${temporaryCurrentSite}/gallery-03.png`,
     locations: "/images/approved/locations-hero-studio-room.jpg",
