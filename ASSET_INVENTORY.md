@@ -38,7 +38,8 @@ All media references are centralized in `app/media.ts`. Production assets are ap
 | `public/images/approved/services-hero-client-lash-portrait.jpg` | Services | Hero beside “Find the service that feels like you.” | Owner-supplied finished custom lash portrait | 3:4 | Approved production; web optimized from owner-supplied JPG |
 | `public/images/approved/gallery-hero-finished-lash-portrait.jpg` | Gallery | Hero image beside “Portraits in softness, shape, and light.” | Owner-supplied finished lash portrait | 3:4 | Approved production |
 | `public/images/approved/gallery-client-portrait-01.jpg` through `gallery-client-portrait-26.jpg` | Gallery | Client portfolio grid and accessible image viewer | Owner-supplied client lash photography | Mixed portrait and square | Approved production |
-| `public/images/temporary-current-site/gallery-01.png` through `gallery-08.jpg` | Experience, FAQ | Supporting mapping and page imagery | Existing-site lash portfolio | Mixed | Temporary production placeholders; removed from Gallery portfolio and Services hero |
+| `public/images/approved/faq-hero-lash-application.jpg` | FAQ | Hero | Jen applying eyelash extensions to a client | 1:1 | Approved production; web optimized from owner-supplied JPG |
+| `public/images/temporary-current-site/gallery-01.png` through `gallery-08.jpg` | Experience | Supporting mapping imagery | Existing-site lash portfolio | Mixed | Temporary production placeholders; removed from Gallery portfolio, Services hero, and FAQ hero |
 | `public/images/beauty-portrait-02.jpeg` and `beauty-portrait-03.jpeg` | Media registry, Services, Contact | Reserved editorial portrait studies | Supporting and optional future editorial use | Mixed | Temporary stock; removed from Gallery portfolio |
 | `public/og.png` | Media archive | Legacy Open Graph image | Retained non-logo campaign artwork, no longer used by metadata | 1.75:1 | Temporary, currently unused |
 

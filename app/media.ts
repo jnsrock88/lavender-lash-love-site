@@ -210,7 +210,7 @@ export const media = {
     services: "/images/approved/services-hero-client-lash-portrait.jpg",
     gallery: "/images/approved/gallery-hero-finished-lash-portrait.jpg",
     contact: "/images/beauty-portrait-03.jpeg",
-    faq: `${temporaryCurrentSite}/gallery-03.png`,
+    faq: "/images/approved/faq-hero-lash-application.jpg",
     locations: "/images/approved/locations-hero-studio-room.jpg",
   },
 } as const;

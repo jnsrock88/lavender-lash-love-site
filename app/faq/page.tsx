@@ -15,8 +15,8 @@ export default function FAQPage() {
         eyebrow="Frequently asked questions"
         title="A little clarity, before you arrive."
         image={media.pageHeroes.faq}
-        imageAlt="Close-up of finished lash artistry"
-        label="Temporary current-site imagery"
+        imageAlt="Jen applying eyelash extensions to a client"
+        label="Lash application"
       />
       <section className="faq-groups section-pad">
         {faqGroups.map((group, index) => (

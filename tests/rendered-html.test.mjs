@@ -158,6 +158,9 @@ test("renders the approved appointment FAQ guidance and complete service guide",
   assert.equal(response.status, 200);
 
   const html = await response.text();
+  assert.match(html, /faq-hero-lash-application\.jpg/);
+  assert.match(html, /Jen applying eyelash extensions to a client/);
+  assert.doesNotMatch(html, /temporary-current-site\/gallery-03\.png/);
   assert.match(html, /Please arrive with clean lashes and no mascara/i);
   assert.match(html, /Please use the restroom before your service/i);
   assert.match(html, /personalized consultation before the service begins/i);
