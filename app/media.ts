@@ -15,7 +15,7 @@ export const media = {
   },
   services: {
     classic: "/images/approved/classic-lashes-result.jpg",
-    hybrid: `${temporaryCurrentSite}/service-hybrid.png`,
+    hybrid: "/images/approved/full-set-lashes-result.jpg",
     volume: "/images/approved/volume-lashes-result.jpg",
     fourthPlaceholder: "/images/beauty-portrait-02.jpeg",
     keratin: "/images/approved/korean-lash-lift-tint.jpg",

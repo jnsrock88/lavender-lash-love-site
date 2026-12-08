@@ -29,7 +29,8 @@ All media references are centralized in `app/media.ts`. Production assets are ap
 | `public/images/beauty-portrait-01.jpeg` | Media registry | Reserved editorial beauty portrait | Optional future editorial use | 2:3 | Temporary stock, currently unused |
 | `public/images/approved/classic-lashes-result.jpg` | Home, Services | Classic Lashes | Owner-supplied close-up of a finished classic lash set | 1094:1438 | Approved production; web optimized from owner-supplied PNG |
 | `public/images/temporary-current-site/service-classic.jpg` | Media archive | Former Classic Lashes image | Replaced existing-site lash result | 1:1 | Temporary, currently unused |
-| `public/images/temporary-current-site/service-hybrid.png` | Home, Services | Lash Full Set | Existing-site lash result | 1:1 | Temporary production placeholder |
+| `public/images/approved/full-set-lashes-result.jpg` | Home, Services | Lash Full Set | Owner-supplied close-up of a finished full lash set | 947:1184 | Approved production; web optimized from owner-supplied JPG |
+| `public/images/temporary-current-site/service-hybrid.png` | Media archive | Former Lash Full Set image | Replaced existing-site lash result | 1:1 | Temporary, currently unused |
 | `public/images/approved/volume-lashes-result.jpg` | Home, Services | Volume Lashes | Owner-supplied portrait featuring a finished volume lash set | 1086:1448 | Approved production; web optimized from owner-supplied PNG |
 | `public/images/temporary-current-site/service-volume.jpg` | Media archive | Former Volume Lashes image | Replaced existing-site lash result | 1:1 | Temporary, currently unused |
 | `public/images/beauty-portrait-02.jpeg` | Home, Services | Additional Services | Editorial beauty image | 2:3 | Temporary stock |
