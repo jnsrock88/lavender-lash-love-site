@@ -243,6 +243,13 @@ test("keeps the Policies layout constrained on mobile screens", async () => {
   assert.match(css, /\.policy-list h2 \{[\s\S]*?overflow-wrap: anywhere/);
 });
 
+test("keeps regular text and navigation at accessible minimum sizes", async () => {
+  const css = await readFile(new URL("../app/globals.css", import.meta.url), "utf8");
+  assert.match(css, /font-size:\s*max\(1rem, 1em\)\s*!important/);
+  assert.match(css, /\.desktop-nav a,[\s\S]*font-size:\s*0\.875rem\s*!important/);
+  assert.match(css, /\.mobile-booking[\s\S]*font-size:\s*0\.875rem\s*!important/);
+});
+
 test("keeps business links and media centralized", async () => {
   const [content, media, home, services, contact, locations, chrome] = await Promise.all([
     readFile(new URL("../app/content.ts", import.meta.url), "utf8"),

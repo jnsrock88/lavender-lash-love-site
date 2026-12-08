@@ -102,6 +102,51 @@ img {
   transform: translateY(0);
 }
 
+/* Readability floors: preserve the delicate hierarchy without undersized type. */
+p,
+li,
+dd,
+dt,
+blockquote,
+summary,
+input,
+textarea,
+select {
+  font-size: max(1rem, 1em) !important;
+}
+
+.eyebrow,
+.brand-announcement p,
+.desktop-nav a,
+.header-book,
+.mobile-menu nav a span,
+.mobile-menu-foot,
+.button,
+.text-link,
+.service-number,
+.service-card-price,
+.service-book-button,
+.services-category-nav a,
+.faq-service-guide-label,
+.faq-service-option .faq-service-warning,
+.about-chapter-number,
+.about-chapter-kicker,
+.about-statement > span,
+.jen-note > span,
+.location-detail dt,
+.contact-methods span,
+.contact-locations article > span,
+.policies-page aside span,
+.policy-table-wrap th,
+.footer-nav p,
+.footer-nav a,
+.footer-book > p:first-child,
+.footer-book a,
+.footer-base,
+.mobile-booking {
+  font-size: 0.875rem !important;
+}
+
 h1,
 h2,
 h3,
