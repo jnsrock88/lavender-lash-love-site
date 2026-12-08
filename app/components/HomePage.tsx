@@ -65,6 +65,7 @@ export function HomePage() {
             fill
             priority
             sizes="(max-width: 760px) 100vw, 58vw"
+            style={{ objectFit: "contain" }}
           />
         </div>
       </section>
@@ -83,6 +84,7 @@ export function HomePage() {
             alt="Jen Shedrock, artist behind Lavender Lash Love"
             fill
             sizes="(max-width: 760px) 48vw, 30vw"
+            style={{ objectFit: "contain" }}
           />
           <span className="image-orb" aria-hidden="true" />
           <span className="image-star" aria-hidden="true">✦</span>
