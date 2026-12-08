@@ -3,6 +3,7 @@ const temporaryCurrentSite = "/images/temporary-current-site";
 export const media = {
   brand: {
     logo: "/brand/logo-primary-transparent-2026.png",
+    socialSharing: "/brand/social-sharing-2026.jpg",
   },
   home: {
     hero: "/images/approved/home-hero-lash-care-products.jpg",

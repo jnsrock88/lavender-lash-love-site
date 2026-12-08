@@ -62,8 +62,43 @@ test("server-renders the Lavender Lash Love homepage", async () => {
   assert.match(html.replaceAll("<!-- -->", ""), /© 2012 Lavender Lash Love/);
   assert.doesNotMatch(html, /Copyright year placeholder/i);
   assert.match(html, /\/brand\/logo-primary-transparent-2026\.png/);
+  assert.match(html, /\/brand\/social-sharing-2026\.jpg/);
+  assert.match(html, /property="og:image" content="https:\/\/lavlashluv\.com\/brand\/social-sharing-2026\.jpg"/i);
+  assert.match(html, /name="twitter:card" content="summary_large_image"/i);
+  assert.match(html, /application\/ld\+json/i);
+  assert.match(html, /"@type":"BeautySalon"/i);
+  assert.match(html, /11326 Ventura Blvd/i);
+  assert.match(html, /1421 E Thousand Oaks Blvd/i);
   assert.match(html, /<link[^>]+rel="stylesheet"[^>]+\/assets\/index-[^"]+\.css/i);
   assert.doesNotMatch(html, /Your site is taking shape|codex-preview/i);
+});
+
+test("serves crawlable robots and sitemap metadata routes", async () => {
+  const [robotsResponse, sitemapResponse] = await Promise.all([
+    render("/robots.txt"),
+    render("/sitemap.xml"),
+  ]);
+
+  assert.equal(robotsResponse.status, 200);
+  const robots = await robotsResponse.text();
+  assert.match(robots, /User-Agent: \*/i);
+  assert.match(robots, /Allow: \/$/im);
+  assert.match(robots, /Sitemap: https:\/\/lavlashluv\.com\/sitemap\.xml/i);
+
+  assert.equal(sitemapResponse.status, 200);
+  const sitemap = await sitemapResponse.text();
+  for (const pathname of [
+    "",
+    "/services",
+    "/gallery",
+    "/about",
+    "/locations",
+    "/faq",
+    "/contact",
+    "/policies",
+  ]) {
+    assert.match(sitemap, new RegExp(`<loc>https://lavlashluv\\.com${pathname}</loc>`));
+  }
 });
 
 test("server-renders every approved primary route", async () => {

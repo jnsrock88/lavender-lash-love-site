@@ -5,6 +5,7 @@ All media references are centralized in `app/media.ts`. Production assets are ap
 | Filename | Page | Section | Image role | Source ratio | Status |
 | --- | --- | --- | --- | --- | --- |
 | `public/brand/logo-primary-transparent-2026.png` | Global | Header, footer, 404, favicon, social metadata | Official protected primary logo, rendered uncropped and proportionally | 3782:1508 transparent canvas | Approved production; sole logo asset |
+| `public/brand/social-sharing-2026.jpg` | Global | Open Graph and X/Twitter social metadata | Dedicated branded social-sharing card using approved product photography with restrained cream, aubergine, lavender, and champagne styling | 1200:630 | Approved production |
 | `public/images/approved/jen-about-hero.jpeg` | Media registry | Former Home Meet Jen portrait | Artist portrait | 4:5 | Approved, retained for About hero |
 | `public/images/approved/jen-about-hero.jpeg` | About Jen | Hero | Portrait-led artist hero | 4:5 | Approved production |
 | `public/images/approved/jen-meet-portrait.jpg` | Home, About Jen | Meet Jen portrait | Owner-supplied solo portrait of Jen | 3:4 | Approved production; web optimized from owner-supplied PNG |

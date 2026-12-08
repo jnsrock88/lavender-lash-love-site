@@ -7,6 +7,8 @@ const lashExtensionAppointmentDetails =
   "Appointment time includes cleansing and prep, grown-out lash removal, application, sealing, and service closeout.";
 
 export const business = {
+  name: "Lavender Lash Love",
+  siteUrl: "https://lavlashluv.com",
   foundedYear: 2012,
   booking: {
     chooser: GLOSSGENIUS_BOOKING_URL,
@@ -33,6 +35,25 @@ export const business = {
       salon: "D. Miller Hair Lounge",
       addressLines: ["11326 Ventura Blvd", "Studio City, CA 91604"],
       address: "11326 Ventura Blvd, Studio City, CA 91604",
+      postalAddress: {
+        streetAddress: "11326 Ventura Blvd",
+        addressLocality: "Studio City",
+        addressRegion: "CA",
+        postalCode: "91604",
+        addressCountry: "US",
+      },
+      openingHours: [
+        {
+          dayOfWeek: ["Tuesday", "Wednesday", "Friday"],
+          opens: "10:00",
+          closes: "18:00",
+        },
+        {
+          dayOfWeek: ["Thursday"],
+          opens: "12:00",
+          closes: "18:00",
+        },
+      ],
       schedule: [
         "Tuesday: 10:00 AM–6:00 PM",
         "Wednesday: 10:00 AM–6:00 PM",
@@ -50,6 +71,20 @@ export const business = {
       salon: "Goddess Beauty Salon",
       addressLines: ["1421 E Thousand Oaks Blvd", "Thousand Oaks, CA 91362"],
       address: "1421 E Thousand Oaks Blvd, Thousand Oaks, CA 91362",
+      postalAddress: {
+        streetAddress: "1421 E Thousand Oaks Blvd",
+        addressLocality: "Thousand Oaks",
+        addressRegion: "CA",
+        postalCode: "91362",
+        addressCountry: "US",
+      },
+      openingHours: [
+        {
+          dayOfWeek: ["Saturday"],
+          opens: "10:00",
+          closes: "18:00",
+        },
+      ],
       schedule: [
         "Saturday: 10:00 AM–6:00 PM",
         "Sunday: Closed",
