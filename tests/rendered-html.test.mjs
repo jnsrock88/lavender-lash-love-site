@@ -78,6 +78,19 @@ test("server-renders every approved primary route", async () => {
   }
 });
 
+test("renders the approved 20-image client gallery without temporary portfolio imagery", async () => {
+  const response = await render("/gallery");
+  assert.equal(response.status, 200);
+
+  const html = await response.text();
+  for (let index = 1; index <= 20; index += 1) {
+    assert.match(html, new RegExp(`gallery-client-portrait-${String(index).padStart(2, "0")}\\.jpg`));
+  }
+  assert.equal((html.match(/gallery-client-portrait-\d{2}\.jpg/g) ?? []).length, 20);
+  assert.doesNotMatch(html, /Temporary portfolio imagery|temporary selections/i);
+  assert.doesNotMatch(html, /temporary-current-site\/gallery-|beauty-portrait-0[12]\.jpeg/);
+});
+
 test("renders the four approved About Jen chapters with Jen's portrait and photo spaces", async () => {
   const response = await render("/about");
   assert.equal(response.status, 200);

@@ -13,7 +13,7 @@ export default function GalleryPage() {
       <PageHero
         eyebrow="Selected work"
         title="Portraits in softness, shape, and light."
-        intro="A curated study of detail and expression. Current images are temporary selections from Lavender Lash Love’s existing portfolio."
+        intro="A curated study of detail and expression, featuring custom work created for Lavender Lash Love clients."
         image={media.pageHeroes.gallery}
         imageAlt="Client portrait showcasing a finished custom eyelash extension set"
         imageFit="contain"

@@ -41,11 +41,10 @@ export function LightboxGallery() {
     <>
       <div className="portfolio-grid">
         {portfolio.map((item, index) => (
-          <figure className={item.className} key={`${item.label}-${index}`}>
+          <figure className={item.className} key={item.src}>
             <button type="button" onClick={() => setActive(index)} aria-label={`Open ${item.label} image`}>
-              <Image src={item.src} alt={item.alt} fill sizes="(max-width: 700px) 92vw, 45vw" />
+              <Image src={item.src} alt={item.alt} fill sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 30vw" />
             </button>
-            <figcaption>{item.label} · Temporary portfolio imagery</figcaption>
           </figure>
         ))}
       </div>
@@ -67,7 +66,7 @@ export function LightboxGallery() {
         >
           <button ref={closeButton} className="lightbox-close" type="button" onClick={close} aria-label="Close image viewer">×</button>
           <button className="lightbox-prev" type="button" onClick={previous} aria-label="Previous image">Previous</button>
-          <figure>
+          <figure className="lightbox-figure">
             <Image
               src={portfolio[active].src}
               alt={portfolio[active].alt}
@@ -75,7 +74,6 @@ export function LightboxGallery() {
               sizes="95vw"
               priority
             />
-            <figcaption>{portfolio[active].label} · Temporary portfolio imagery</figcaption>
           </figure>
           <button className="lightbox-next" type="button" onClick={next} aria-label="Next image">Next</button>
         </div>
